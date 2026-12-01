@@ -1,0 +1,3 @@
+lrn,last_name,first_name,middle_name,suffix,batch_year,exit_level,shs_strand,email,contact_no,gender,current_address
+109876543201,Dela Cruz,Maria,Santos,,2025,SHS_Graduate,STEM,maria.delacruz@example.edu.ph,09171234501,Female,Philippines
+109876543202,Reyes,Juan,Garcia,Jr.,2025,JHS_Completer,,juan.reyes@example.edu.ph,09181234502,Male,Philippines
