@@ -1,0 +1,83 @@
+# =========================================
+# ENVIRONMENT AND SECRET CONFIGURATION
+# =========================================
+.env
+.env.*
+!.env.example
+
+# =========================================
+# OPERATING SYSTEM FILES
+# =========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================================
+# EDITORS AND IDE
+# =========================================
+.idea/
+.vscode/
+*.sublime-workspace
+*.swp
+*.swo
+*.tmp
+
+# =========================================
+# PHP AND COMPOSER GENERATED FILES
+# =========================================
+/vendor/
+
+# =========================================
+# LOGS
+# =========================================
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+*.log
+
+# =========================================
+# CACHE
+# =========================================
+/storage/cache/*
+!/storage/cache/.gitkeep
+
+/cache/
+
+# =========================================
+# PRIVATE UPLOADS
+# =========================================
+/storage/app/uploads/*
+!/storage/app/uploads/.gitkeep
+
+/storage/app/imports/*
+!/storage/app/imports/.gitkeep
+
+# =========================================
+# GENERATED EXPORTS
+# =========================================
+/storage/exports/*
+!/storage/exports/.gitkeep
+
+# =========================================
+# DATABASE BACKUPS
+# =========================================
+/storage/backups/*
+!/storage/backups/.gitkeep
+
+*.sql.bak
+*.sql.gz
+*.dump
+
+# =========================================
+# TEMPORARY FILES
+# =========================================
+/tmp/
+/temp/
+*.temp
+*.cache
+
+# =========================================
+# TEST AND COVERAGE OUTPUT
+# =========================================
+/coverage/
+.phpunit.cache/
