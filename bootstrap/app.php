@@ -109,7 +109,7 @@ function e(mixed $value): string
 function base_url_path(): string
 {
     $scriptName = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/index.php');
-    $dir = rtrim(dirname($scriptName), '/');
+    $dir = rtrim(str_replace('\\', '/', dirname($scriptName)), '/');
     return ($dir === '' || $dir === '.') ? '' : $dir;
 }
 
